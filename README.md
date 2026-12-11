@@ -28,9 +28,9 @@ This project explores customer purchasing behaviour using SQL. The analysis focu
 - Data aggregation
 
 ## Project Structure
-- `data/` – Dataset used for analysis.
+- `data/` – Cleaned dataset used for analysis.
 - `sql/` – SQL scripts containing the analysis.
-- `images/` – Screenshots of selected query results.
+
 
 ## Key Insights
 This section presents the findings obtained from the SQL analysis.
